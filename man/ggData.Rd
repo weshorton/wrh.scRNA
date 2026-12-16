@@ -10,6 +10,11 @@ ggData(plot_gg, featName_v = "Gene", idName_v)
 \item{plot_gg}{ggplot object}
 
 \item{featName_v}{name for the rows of the ggplot, usually "Gene" for my purposes}
+
+\item{idName_v}{usually "Treatment" or whatever the grouping variable for the plot was.}
+}
+\value{
+data.table same size as plot
 }
 \description{
 Get data from ggplot in specific format (maybe only works for dotplots?)
