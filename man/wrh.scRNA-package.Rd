@@ -11,5 +11,10 @@ Helper functions for some common operations in the Seurat scRNAseq workflow and 
 \author{
 \strong{Maintainer}: Wes Horton \email{hortowe@ohsu.edu}
 
+Authors:
+\itemize{
+  \item Wes Horton \email{hortowe@ohsu.edu}
+}
+
 }
 \keyword{internal}
