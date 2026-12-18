@@ -53,19 +53,19 @@ names(b12_myeloidBadColors_v) <- c("Non-classical monocytes", "Recruited monocyt
 
 ### B12 Myeloid Collapsed
 b12_myeloidColors_v <- c("#CC79A7", "#D55E00", "#009E73", "#56B4E9", "#F0E442", "#0072B2", "#DC050C")
-names(b12_myeloidColors_v) <- c("Type 1 IFN-activated macrophages and DCs", "M2-like TAMs", "Neutrophils", "Inflammatory monocytes",
-                                "Tumor-resident macrophages", "cDC1 CD103+", "Monocyte-derived DCs")
+names(b12_myeloidColors_v) <- c("Type 1 IFN-activated mixed myeloid pop", "M2-like macrophages", "Neutrophils", "Inflammatory monocytes",
+                                "Tissue-resident macrophages", "cDC1 CD103+", "Monocyte-derived DCs")
 
 ### B12 Myeloid Pop Map
 b12_myeloidPopMap_dt <- data.table("sPop" = c("cDC1s", "Migratory DCs", "Immunosuppressive myeloid", "Inflammatory monocytes", "Non-classical monocytes", "Recruited monocytes", "TAMs"),
-                                   "collapsePop" = c("DCs", "DCs", "Immunosuppressive myeloid", "Inflammatory monocytes", "Non-classical monocytes", "Recruited monocytes", "TAMs"),
-                                   "newPop" = c("m6", "m6", "m3", "m4", "m5", "m2", "m1"),
-                                   "finalPop" = c("cDC1 CD103+", "Monocyte-derived DCs", "Neutrophils", "Inflammatory monocytes", "Tumor-resident macrophages", "M2-like TAMs", 
-                                                  "Type 1 IFN-activated macrophages and DCs"))
+                                   "finalPop" = c("cDC1 CD103+", "Monocyte-derived DCs", "Neutrophils", "Inflammatory monocytes", "Type 1 IFN-activated mixed myeloid pop", "M2-like macrophages", 
+                                                  "Tissue-resident macrophages"),
+                                   "collapsePop" = c("DCs", "DCs", "Neutrophils", "Inflammatory monocytes", "Type 1 IFN-activated mixed myeloid pop", "M2-like macrophages", 
+                                                     "Tissue-resident macrophages"))
 setkey(b12_myeloidPopMap_dt, "finalPop")
 
-b12_myeloidPopMap_dt$finalPopCollapse <- b12_myeloidPopMap_dt$finalPop
-b12_myeloidPopMap_dt[finalPop %in% c("cDC1 CD103+", "Monocyte-derived DCs"), finalPopCollapse := "DCs"]
+# b12_myeloidPopMap_dt$finalPopCollapse <- b12_myeloidPopMap_dt$finalPop
+# b12_myeloidPopMap_dt[finalPop %in% c("cDC1 CD103+", "Monocyte-derived DCs"), finalPopCollapse := "DCs"]
 
 ### Change color names - this is from when using m's
 # for (i in 1:length(b12_myeloidColors_v)) {
