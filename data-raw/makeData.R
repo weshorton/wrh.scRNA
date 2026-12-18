@@ -75,7 +75,7 @@ setkey(b12_myeloidPopMap_dt, "finalPop")
 
 ### B12 Neoplastic
 b12_neoplasticColors_v <- c("#AE76A3", "#1965B0", "#7BAFDE", "#CAE0AB", "#F6C141")
-names(b12_neoplasticColors_v) <- paste0("neo.c", 0:4)
+names(b12_neoplasticColors_v) <- paste0("c", 0:4)
 
 ### Save all B12
 usethis::use_data(b12_lymphoidBadColors_v, overwrite = T)
@@ -136,7 +136,7 @@ b3_myeloidPopMap_dt <- data.table("sPop" = c("Immunosuppressive Myeloid", "Infla
 
 ### B3 Neoplastic
 b3_neoplasticColors_v <- c("#D1BBD7", "#AE76A3", "#882E72", "#1965B0", "#5289C7", "#7BAFDE", "#90C987", "#CAE0AB", "#F7F056", "#F6C141", "#F1932D", "#E8601C", "#DC050C")
-names(b3_neoplasticColors_v) <- paste0("neo.c", 0:12)
+names(b3_neoplasticColors_v) <- paste0("c", 0:12)
 
 ### Save all B3
 usethis::use_data(b3_lymphoidBadColors_v, overwrite = T)
